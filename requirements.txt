@@ -1,0 +1,10 @@
+# Core
+numpy>=1.20
+opencv-python>=4.5
+matplotlib>=3.3
+
+# Основной детектор (EfficientDet-Lite0 через MediaPipe)
+mediapipe>=0.10.0
+
+# Legacy fallback (раскомментируйте для YOLO):
+# ultralytics
